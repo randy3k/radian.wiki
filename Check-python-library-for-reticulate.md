@@ -1,16 +1,17 @@
 Use `rice` shell mode to execute `cat `which rice` | head -n 1` and compare it to `reticulate ::py_discover_config()`.
 
+```bash
+(rmbpro)-~$ rice --version
+rice version: 0.0.27-dev
+python version: 3.5.3
+python executable: /Users/Randy/miniconda3/bin/python
+```
 ```r
 (rmbpro)-~$ rice
 R version 3.4.1 (2017-06-30) -- Single Candle
 Platform: x86_64-apple-darwin16.7.0
 
-#!> cat `which rice` | head -n 1
-#!/Users/Randy/miniconda3/bin/python
-
-r$> library(reticulate)
-
-r$> py_discover_config()
+r$> reticulate::py_discover_config()
 python:         /Users/Randy/miniconda3/bin/python
 libpython:      /Users/Randy/miniconda3/lib/libpython3.5m.dylib
 pythonhome:     /Users/Randy/miniconda3:/Users/Randy/miniconda3
