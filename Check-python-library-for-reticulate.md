@@ -1,3 +1,5 @@
+Use `rice` shell mode to execute `cat `which rice` | head -n 1` and compare it to `reticulate ::py_discover_config()`.
+
 ```r
 (rmbpro)-~$ rice
 R version 3.4.1 (2017-06-30) -- Single Candle
@@ -20,3 +22,5 @@ python versions found:
  /Users/Randy/miniconda3/bin/python
  /usr/bin/python
 ```
+
+If they are different, you probably haven't installed `numpy` for the python which `rice` uses.
